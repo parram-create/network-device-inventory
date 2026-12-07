@@ -3,7 +3,10 @@
 # Description: Register, view, and save network devices.
 # Author: Manuel Parra
 # Date: December 1, 2026
-# Code development assistance: ChatGPT (OpenAI)
+# References:
+# Jim Bailey - CS161P Python Programming Textbook
+# Brad Miller and David Ranum -
+# How to Think Like a Computer Scientist
 
 def valid_ip(ip):
     """Check the format of an IPv4 address."""
