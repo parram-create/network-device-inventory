@@ -37,5 +37,5 @@ Saved inventories cannot yet be loaded automatically.
 These course materials were used to study Python
 concepts and verify the program,
 
-https://youtu.be/GJhEWm4WsV0
+[Code Walkthrough] https://youtu.be/GJhEWm4WsV0
 
